@@ -1,0 +1,10 @@
+let studentname:String="Bhanu";
+let age:number=20;
+let isStudent :boolean=true;
+let subjects:String[]=["html", "css"];
+let details:any="Computer Science";
+console.log("Name", studentname);
+console.log("Age:" , age);
+console.log("Student :",isStudent);
+console.log("Subject:", subjects);
+console.log("Details:", details);
